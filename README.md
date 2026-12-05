@@ -1,4 +1,5 @@
-# EduGateBot: Smart Access Control for Academic Content
+# GateSphere
+Cloud-Native Secure Content Access & DevSecOps Automation Platform
 
 EduGateBot is an automated, secure Telegram bot designed to streamline the distribution of academic resources (notes, video lectures, and assignments). It features a robust, token-based authorization gating system that enforces a strict 24-hour access window following user ad/shortlink validation, ensuring optimal resource security and monetization workflows.
 
